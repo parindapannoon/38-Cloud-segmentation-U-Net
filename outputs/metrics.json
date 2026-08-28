@@ -1,0 +1,26 @@
+{
+  "pixel_accuracy": 0.8663029017257587,
+  "iou": 0.7450113183031025,
+  "f1_dice_score": 0.8538756287581816,
+  "precision": 0.8387023542759989,
+  "recall": 0.8696080292364233,
+  "original_test_samples": 9201,
+  "test_samples": 6205,
+  "visualizations_saved": 10,
+  "visualization_patch_ids": [
+    "100_5_by_16_LC08_L1TP_029032_20160720_20170222_01_T1",
+    "112_6_by_7_LC08_L1TP_034037_20160520_20170223_01_T1",
+    "122_6_by_17_LC08_L1TP_050024_20160520_20170324_01_T1",
+    "126_7_by_6_LC08_L1TP_032037_20160420_20170223_01_T1",
+    "198_10_by_9_LC08_L1TP_050024_20160520_20170324_01_T1",
+    "215_11_by_5_LC08_L1TP_050024_20160520_20170324_01_T1",
+    "249_11_by_19_LC08_L1TP_064012_20160420_20170223_01_T1",
+    "269_13_by_17_LC08_L1TP_029041_20160720_20170222_01_T1",
+    "342_17_by_6_LC08_L1TP_050024_20160520_20170324_01_T1",
+    "90_5_by_6_LC08_L1TP_034033_20160520_20170223_01_T1"
+  ],
+  "missing_visualization_patch_ids": [],
+  "checkpoint": "D:\\TestPart4\\outputs\\bce\\best_model.pth",
+  "device": "cuda:0",
+  "ground_truth_directory": "Dataset\\38-Cloud_test\\test_gt"
+}

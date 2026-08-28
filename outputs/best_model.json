@@ -1,0 +1,6 @@
+{
+    "selected_loss": "bce",
+    "checkpoint": "D:\\TestPart4\\outputs\\bce\\best_model.pth",
+    "validation_iou": 0.8150106974014899,
+    "validation_f1": 0.898078069956153
+}

@@ -1,0 +1,16 @@
+{
+    "bce": {
+        "loss_function": "bce",
+        "best_validation_iou": 0.8150106974014899,
+        "best_validation_f1": 0.898078069956153,
+        "minimum_validation_loss": 0.2578815817832947,
+        "checkpoint": "D:\\TestPart4\\outputs\\bce\\best_model.pth"
+    },
+    "bce_dice": {
+        "loss_function": "bce_dice",
+        "best_validation_iou": 0.8088212000406074,
+        "best_validation_f1": 0.8943074692354527,
+        "minimum_validation_loss": 0.2192324697971344,
+        "checkpoint": "D:\\TestPart4\\outputs\\bce_dice\\best_model.pth"
+    }
+}
